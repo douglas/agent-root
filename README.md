@@ -25,7 +25,7 @@ agent-root is one bash script around `pkexec`, made for Omarchy. On another Linu
 
 ```bash
 mkdir -p ~/.local/bin
-curl -fsSL https://raw.githubusercontent.com/jankeesvw/agent-root/main/agent-root -o ~/.local/bin/agent-root
+curl -fsSL https://raw.githubusercontent.com/douglas/agent-root/main/agent-root -o ~/.local/bin/agent-root
 chmod +x ~/.local/bin/agent-root
 agent-root "Try agent-root" whoami
 ```
